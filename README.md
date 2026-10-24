@@ -55,27 +55,28 @@ Prior to focusing full-time on software and systems architecture, founded, built
 `MULTI-INDUSTRY E-COMMERCE` `SUPPLY CHAIN & FULFILLMENT` `GLOBAL LOGISTICS` `PAYMENT INFRASTRUCTURE`
 
 ### 🛡️ Systems assurance, security architecture & threat modeling
+*Adversarial threat modeling, wire-level protocol dissection, cryptographic supply-chain provenance, and high-assurance isolation.*
 
-Systems assurance and defensive architecture spanning distributed infrastructure, formalized threat intelligence, offensive security toolchains, and cloud-native observability:
+Systems assurance and defensive architecture spanning distributed infrastructure, formalized threat modeling, adversarial attack-surface reduction, and cloud-native observability:
 
-* **Offensive Security & Red-Team Operations**:
-  * Advanced Cyber Threat Intelligence (CTI) & Adversarial Tactics (MITRE ATT&CK / Lockheed Martin Cyber Kill Chain).
-  * Network packet dissection, OSI Layer 2–7 state inspection, and protocol fuzzing (`Wireshark`, `tcpdump`, raw socket analysis).
-  * Vulnerability assessment, penetration testing methodology, and offensive Linux security toolchains (`Kali Linux`, `OpenVAS`, cryptanalysis).
-* **Defensive Hardening & Insider Threat Counter-Intelligence**:
-  * Architectural design of Modern Insider Threat & Provenance Tampering Detection Programs (detecting unauthorized AST mutations, commit laundering, and rogue committer bypasses).
-  * Network security engineering (Fortinet NSE Network Security Associate).
-  * Cryptographic auditing: AST structural fingerprinting, variable-rename invariant analysis, and SHA-256 / HMAC provenance receipts.
+* **Offensive Security & Adversarial Threat Modeling**:
+  * Cyber Threat Intelligence (CTI) mapping and structured adversarial tradecraft (**MITRE ATT&CK**, **Lockheed Martin Cyber Kill Chain**).
+  * Stateful wire-protocol dissection, raw socket inspection, and protocol fuzzing harnesses across **OSI Layers 2–7** (`Wireshark`, `tcpdump`, stream reassembly).
+  * Vulnerability research, exploit surface reduction, and adversarial simulation across hardened POSIX and Linux kernel runtimes.
+* **Defensive Hardening & Cryptographic Provenance**:
+  * Architecture of high-assurance insider threat counter-intelligence and tamper-evident code provenance frameworks.
+  * Enterprise perimeter defense, segmentation, and zero-trust network access (**Fortinet NSE Network Security**).
+  * Cryptographic auditing: deterministic semantic invariance verification, supply-chain attestation, and cryptographic provenance receipts (`SHA-256` / `HMAC` non-repudiation).
 * **Autonomous Multi-Agent & Protocol Engineering (MCP)**:
-  * Model Context Protocol (MCP) Certified Architecture (Official Anthropic Advanced Implementation & client/server wire protocols).
-  * Multi-agent delegation networks, autonomous subagents, and declarative skill harnesses.
-  * Invariant-driven CI/CD execution airlocks (ZeroSlop™ deterministic compiler guards).
+  * **Model Context Protocol (MCP)** Architecture (Anthropic wire specification, transport layers, client/server lifecycle contracts).
+  * Multi-agent delegation topologies, isolated tool execution boundaries, and fail-closed permission models.
+  * Invariant-driven CI/CD execution airlocks (**ZeroSlop™** deterministic compiler and CWE mitigation guards).
 * **Cloud-Native Observability & High-Assurance Infrastructure**:
-  * Prometheus Systems Observability & Telemetry Pipeline Engineering (PCA).
-  * Container isolation, microVM execution boundaries (Firecracker), and high-throughput POSIX automation.
-  * Low-latency distributed communications (XMPP core protocol architecture, decentralized messaging).
+  * **Prometheus Systems Observability & Telemetry Pipeline Engineering (PCA)**: time-series metrics ingestion, alerting thresholds, and distributed instrumentation.
+  * Hardware-assisted microVM isolation, container sandboxing boundaries (**AWS Firecracker**, namespace/cgroup isolation), and POSIX execution boundaries.
+  * Low-latency distributed communications (**XMPP** core protocol architecture, federated and decentralized state synchronization).
 
-`CYBER THREAT INTELLIGENCE (CTI)` `CYBER KILL CHAIN` `INSIDER THREAT PROGRAMS` `FORTINET NSE` `PENETRATION TESTING & KALI LINUX` `PACKET DISSECTION & OSI L2-L7` `ANTHROPIC MCP CERTIFIED` `PROMETHEUS OBSERVABILITY (PCA)` `CRYPTOGRAPHIC PROVENANCE & AST AUDITING`
+`THREAT INTELLIGENCE` `MITRE ATT&CK` `L2–L7 PROTOCOLS` `HIGH-ASSURANCE PROVENANCE` `ANTHROPIC MCP` `ZERO-TRUST` `PROMETHEUS (PCA)` `MICROVMS`
 
 ---
 
@@ -283,8 +284,6 @@ Open to **selective projects, founder collaborations, and technically ambitious 
 </a>
 
 <br/><br/>
-
-### Less talking. More building.
 
 [Personal Website](https://www.patrickribbsaeter.com/) · [Ribbsaeter Systems](https://www.ribbsaetersystems.com/) · [LinkedIn](https://www.linkedin.com/in/patrickribbsaeter) · [Hugging Face](https://huggingface.co/Patrickribbsaeter)
 
