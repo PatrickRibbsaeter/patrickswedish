@@ -254,6 +254,21 @@ Private systems architecture, client advisory, and commercial engagements operat
 
 Open to **selective projects, founder collaborations, and technically ambitious companies** with real budgets, clear decision-making, and urgency to execute — particularly where the problem is difficult and there is no artificial ceiling on scope or industry.
 
+---
+
+## 🏛️ Direct advisory & surgical engagements
+
+Private systems architecture, compiler engineering, and GPU cluster performance interventions operate under strict institutional confidentiality through **Ribbsaeter Systems**.
+
+| Engagement Structure | Scope & Focus | Commitment & Investment | Intake |
+| :--- | :--- | :--- | :---: |
+| **GPU Cluster & KV Cache Performance Sprint** | 2-week founder-led surgical SWAT intervention on vLLM, SGLang, and custom Triton engines; 30%–60% VRAM reduction & 2x–3x throughput expansion | **$75,000 – $150,000**<br/>*(Flat 2-Week Turnaround)* | [**Book Sprint →**](https://www.patrickribbsaeter.com/#pricing) |
+| **Principal Architecture Retainer** | Continuous compiler & kernel invariant authoring, low-level inference release gatekeeping, direct CTO advisory, and emergency cluster SLA | **$85,000 – $175,000 / mo**<br/>*(Quarterly · 2 Slots Only)* | [**Inquire Retainer →**](https://www.patrickribbsaeter.com/#pricing) |
+| **Time & Materials SWAT** | Founder-led senior capacity for high-severity production stalls, compiler bug hunts, and evolving codebases | **$20,000 – $35,000 / wk**<br/>*(Immediate Availability)* | [**Retain Capacity →**](https://www.patrickribbsaeter.com/#pricing) |
+
+> Complete deliverables, threat models, and corporate invoicing details available on [**patrickribbsaeter.com/#pricing**](https://www.patrickribbsaeter.com/#pricing). Multi-engineer delivery teams and enterprise MSAs partner directly through [**Ribbsaeter Systems™**](https://www.ribbsaetersystems.com/).
+
+
 <br/>
 
 <div align="center">
