@@ -34,7 +34,7 @@ Building and deploying across distributed systems, AI infrastructure, compilers 
 
 A self-taught software developer, systems architect, and technical founder with a **20+ year hands-on engineering, hardware, and commercial foundation** operating at the intersection of **systems engineering, distributed infrastructure, product, and business**.
 
-Experienced across complex, unfamiliar, and mission-critical codebases—rapidly isolating root causes, enforcing architectural invariants, and shipping high-assurance solutions with zero regression footprint.
+Experienced across complex, unfamiliar, and mission-critical codebases—rapidly isolating root causes, enforcing architectural standards, and shipping high-assurance solutions with zero regression footprint.
 
 Engineering is approached from an operator's perspective: software as durable, resilient infrastructure designed to build, operate, automate, and scale sovereign businesses.
 
@@ -106,21 +106,21 @@ Production AI agents, tool-using workflows, orchestration, MCP integrations, mod
 <br/>
 
 ### 🛡️ 4. Product Systems & Flagship Software (ZeroSlop™)
-*Autonomous pull request invariant gatekeeper and deterministic security engine for high-velocity engineering organizations.*
+*Autonomous pull request verification gatekeeper and deterministic security engine for high-velocity engineering organizations.*
 
-Architecture, APIs, SaaS products, internal platforms, deployment, observability, analytics, billing, and operational workflows — including **ZeroSlop™ by Ribbsaeter Systems**, the sovereign pre-flight pull request invariant airlock and deterministic security engine ([**Enterprise Zero-Retention Security Brief →**](https://www.ribbsaetersystems.com/zeroslop/security)).
+Architecture, APIs, SaaS products, internal platforms, deployment, observability, analytics, billing, and operational workflows — including **ZeroSlop™ by Ribbsaeter Systems**, the sovereign pre-flight pull request verified airlock and deterministic security engine ([**Enterprise Zero-Retention Security Brief →**](https://www.ribbsaetersystems.com/zeroslop/security)).
 
-* **Universal Multi-Tier Ecosystem Coverage**: Engineered to satisfy the uncompromising invariant rigor of the world's most demanding production codebases—hyperscale runtimes, compilers, distributed databases, cloud platforms, and specialized developer toolkits.
+* **Universal Multi-Tier Ecosystem Coverage**: Engineered to satisfy the uncompromising engineering rigor of the world's most demanding production codebases—hyperscale runtimes, compilers, distributed databases, cloud platforms, and specialized developer toolkits.
 * **Institutional Impact**:
   * **Engineering Teams**: Guarantees green-first confidence, catches contract breaks and regressions pre-merge, and stops boilerplate churn.
-  * **Technical Leadership & VPs of Engineering**: Enforces deterministic invariant integrity, zero unauthorized test deletions, and substantial reductions in wasted CI runner compute spend.
+  * **Technical Leadership & VPs of Engineering**: Enforces strict production verification integrity, zero silent test regressions, and substantial reductions in wasted CI runner compute spend.
 
 <br/>
 
 <div align="center">
 
 <a href="https://github.com/marketplace/actions/zeroslop-by-ribbsaeter-systems">
-  <img src="./assets/zeroslop-banner.svg" width="100%" alt="ZeroSlop™ by Ribbsaeter Systems — Autonomous CI Pull Request Invariant Gatekeeper &amp; Diff Minimization Engine on GitHub Marketplace" />
+  <img src="./assets/zeroslop-banner.svg" width="100%" alt="ZeroSlop™ by Ribbsaeter Systems — Autonomous CI pull request verification gatekeeper &amp; Diff Minimization Engine on GitHub Marketplace" />
 </a>
 
 <br/><br/>
@@ -167,12 +167,12 @@ Architecture, APIs, SaaS products, internal platforms, deployment, observability
 
 ## Selected upstream engineering
 
-Substantive contributions to established production codebases, working within existing architecture, repository conventions, explicit invariants, review feedback, and regression requirements — categorized across 4 foundational engineering pillars.
+Substantive contributions to established production codebases, working within existing architecture, repository conventions, strict engineering standards, review feedback, and regression requirements — categorized across 4 foundational engineering pillars.
 
 ### ⚡ 1. Frontier AI Inference, GPU Compilers & LLM Runtimes
 *KV-cache prefix optimization, GPU kernel interface slots, model tokenizer parity, and high-throughput inference serving.*
 
-| Project | Domain & Stack | Architectural Invariant & Engineering Focus | Upstream Work |
+| Project | Domain & Stack | Engineering Focus & System Scope | Upstream Work |
 | :--- | :--- | :--- | :---: |
 | **Hugging Face Diffusers** | GenAI · Python | InpaintProcessor 3-tuple return contract preservation when mask tensor input is None | **Merged**<br/>[PR #14481](https://github.com/huggingface/diffusers/pull/14481) |
 | **SGLang** | LLM Runtime · CUDA | Mid-turn inline system message in-place attachment preserving RadixAttention prefix cache | **Checks Green**<br/>[PR #42533](https://github.com/sgl-project/sglang/pull/42533) |
@@ -188,7 +188,7 @@ Substantive contributions to established production codebases, working within ex
 ### 🏛️ 2. Compilers, Low-Level Systems & MicroVM Infrastructure
 *Vector code generation, register liveness preservation, async event-loop timer tracking, and kernel-adjacent microVM runtimes.*
 
-| Project | Domain & Stack | Architectural Invariant & Engineering Focus | Upstream Work |
+| Project | Domain & Stack | Engineering Focus & System Scope | Upstream Work |
 | :--- | :--- | :--- | :---: |
 | **LLVM** | Compiler · C++ | X86 SelectionDAG non-power-of-two vector integer division vectorization and target lowering | **Merged**<br/>[PR #215076](https://github.com/llvm/llvm-project/pull/215076) |
 | **Tokio** | Async Runtime · Rust | Current-thread paused time wake tracking and zero-syscall timer queue preservation | **Merged**<br/>[PR #8595](https://github.com/tokio-rs/tokio/pull/8595) |
@@ -202,7 +202,7 @@ Substantive contributions to established production codebases, working within ex
 ### 💾 3. High-Performance Data Engines & Distributed OLAP
 *Vectorized query execution, partition in-memory ordering, schema nullability conformance, and distributed storage engines.*
 
-| Project | Domain & Stack | Architectural Invariant & Engineering Focus | Upstream Work |
+| Project | Domain & Stack | Engineering Focus & System Scope | Upstream Work |
 | :--- | :--- | :--- | :---: |
 | **DuckDB** | Database · C++ | PIVOT IN list zero-argument `row()` expression preservation and null dereference guard | **Merged**<br/>[PR #26443](https://github.com/duckdb/duckdb/pull/26443) |
 | **Meta Velox** | Query Engine · C++20 | TopNRowNumber in-memory rank ordering correctness and partition stream execution parity | **Merged**<br/>[PR #18529](https://github.com/facebookincubator/velox/pull/18529) |
@@ -217,11 +217,11 @@ Substantive contributions to established production codebases, working within ex
 ### 🤖 4. Autonomous Agent Protocols, Type Systems & Security Governance
 *Deterministic approval chains, MCP protocol streaming, type inference hierarchies, and cryptographic consensus.*
 
-| Project | Domain & Stack | Architectural Invariant & Engineering Focus | Upstream Work |
+| Project | Domain & Stack | Engineering Focus & System Scope | Upstream Work |
 | :--- | :--- | :--- | :---: |
 | **Microsoft Pyright** | Type Checker · TS | Inherited asymmetric descriptor detection and type inference across effective MRO hierarchy | **Merged**<br/>[PR #11605](https://github.com/microsoft/pyright/pull/11605) |
 | **Microsoft TypeSpec** | API Compiler · TS | Playground state synchronization and deterministic compiler regression suite coverage | **Merged**<br/>[PR #11660](https://github.com/microsoft/typespec/pull/11660) |
-| **Microsoft Agent Governance** | Agent Safety · Python | Fail-closed approval-chain invariant enforcement for zero-required-stage configurations | **Merged**<br/>[PR #3448](https://github.com/microsoft/agent-governance-toolkit/pull/3448) |
+| **Microsoft Agent Governance** | Agent Safety · Python | Fail-closed approval-chain security enforcement for zero-required-stage configurations | **Merged**<br/>[PR #3448](https://github.com/microsoft/agent-governance-toolkit/pull/3448) |
 | **Microsoft Agent Governance** | Agent Safety · Python | Policy fixture schema validation rejecting test definitions missing explicit expectations | **Merged**<br/>[PR #3442](https://github.com/microsoft/agent-governance-toolkit/pull/3442) |
 | **eBay NuRaft** | Consensus · C++17 | Rejection of concurrent snapshot sync requests during asynchronous finalization race window | **Merged**<br/>[PR #663](https://github.com/eBay/NuRaft/pull/663) |
 | **Bushido Han** | Agent Tooling · Rust | Windows project-path normalization compatibility with Claude Code workspace slug rules | **Merged**<br/>[PR #105](https://github.com/TheBushidoCollective/han/pull/105) |
@@ -240,9 +240,9 @@ Additional upstream work spans **Meta Pyrefly, Google ADK, OpenAI Python, Ethere
 
 ## Engineering doctrine
 
-> *"The objective is never maximum code volume. It is the most durable, minimal correction that honors the system's architectural invariants."*
+> *"The objective is never maximum code volume. It is the most durable, minimal correction that honors the system's architectural standards."*
 
-Engineering is approached with uncompromising rigor: isolating root causes at the execution layer, maintaining architectural invariants, and delivering resilient, verified solutions.
+Engineering is approached with uncompromising rigor: isolating root causes at the execution layer, maintaining architectural standards, and delivering resilient, verified solutions.
 
 ---
 
@@ -263,7 +263,7 @@ Private systems architecture, compiler engineering, and GPU cluster performance 
 | Engagement Structure | Scope & Focus | Commitment & Investment | Intake |
 | :--- | :--- | :--- | :---: |
 | **GPU Cluster & KV Cache Performance Sprint** | 2-week founder-led surgical SWAT intervention on vLLM, SGLang, and custom Triton engines; 30%–60% VRAM reduction & 2x–3x throughput expansion | **$75,000 – $150,000**<br/>*(Flat 2-Week Turnaround)* | [**Book Sprint →**](https://www.patrickribbsaeter.com/contact?tier=sprint) |
-| **Principal Architecture Retainer** | Continuous compiler & kernel invariant authoring, low-level inference release gatekeeping, direct CTO advisory, and emergency cluster SLA | **$85,000 – $175,000 / mo**<br/>*(Quarterly · 2 Slots Only)* | [**Inquire Retainer →**](https://www.patrickribbsaeter.com/contact?tier=retainer) |
+| **Principal Architecture Retainer** | Continuous compiler & kernel verified authoring, low-level inference release gatekeeping, direct CTO advisory, and emergency cluster SLA | **$85,000 – $175,000 / mo**<br/>*(Quarterly · 2 Slots Only)* | [**Inquire Retainer →**](https://www.patrickribbsaeter.com/contact?tier=retainer) |
 | **Time & Materials SWAT** | Founder-led senior capacity for high-severity production stalls, compiler bug hunts, and evolving codebases | **$20,000 – $35,000 / wk**<br/>*(Immediate Availability)* | [**Retain Capacity →**](https://www.patrickribbsaeter.com/contact?tier=swat) |
 
 > Complete deliverables, threat models, and corporate invoicing details available on [**patrickribbsaeter.com/#pricing**](https://www.patrickribbsaeter.com/#pricing) or inquire directly via [**patrickribbsaeter.com/contact**](https://www.patrickribbsaeter.com/contact). Multi-engineer delivery teams and enterprise MSAs partner directly through [**Ribbsaeter Systems™**](https://www.ribbsaetersystems.com/).
