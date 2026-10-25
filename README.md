@@ -4,7 +4,7 @@
 
 <br/><br/>
 
-### Principal Systems Architect, Software Developer & Technical Founder (20+ Years) · Production Applications · Distributed Systems · Heavy-Context AI
+### Principal Systems Architect, Software Developer & Technical Founder (20+ Years) · Production Applications · Distributed Systems
 
 **Systems. Intelligence. Product. Business.**
 
