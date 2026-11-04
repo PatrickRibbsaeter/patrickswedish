@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/header-v2.svg" width="100%" alt="Patrick Ribbsaeter — Principal Systems Consultant & Founder" />
+<img src="./assets/header-v2.svg" width="100%" alt="Patrick Ribbsaeter (Patrick Ribbsäter) — Principal Systems Architect, Software Developer & Technical Founder" title="Patrick Ribbsaeter (Patrick Ribbsäter) — Ribbsaeter Systems" />
 
 <br/><br/>
 
@@ -15,15 +15,15 @@ Building and deploying across distributed systems, AI infrastructure, compilers 
 <br/>
 
 <a href="https://www.patrickribbsaeter.com/">
-  <img src="./assets/action-website.svg" width="188" height="40" alt="Patrick Ribbsaeter" />
+  <img src="./assets/action-website.svg" width="188" height="40" alt="Patrick Ribbsaeter (Patrick Ribbsäter) — Official Website" title="Patrick Ribbsaeter (Patrick Ribbsäter)" />
 </a>
 &nbsp;&nbsp;
 <a href="https://www.ribbsaetersystems.com/">
-  <img src="./assets/action-systems.svg" width="188" height="40" alt="Ribbsaeter Systems" />
+  <img src="./assets/action-systems.svg" width="188" height="40" alt="Ribbsaeter Systems — Founded by Patrick Ribbsaeter (Patrick Ribbsäter)" title="Ribbsaeter Systems — Patrick Ribbsaeter (Patrick Ribbsäter)" />
 </a>
 &nbsp;&nbsp;
 <a href="https://www.linkedin.com/in/patrickribbsaeter">
-  <img src="./assets/action-linkedin.svg" width="188" height="40" alt="LinkedIn" />
+  <img src="./assets/action-linkedin.svg" width="188" height="40" alt="Patrick Ribbsaeter (Patrick Ribbsäter) on LinkedIn" title="Patrick Ribbsaeter (Patrick Ribbsäter) — LinkedIn" />
 </a>
 
 </div>
@@ -149,7 +149,7 @@ Architecture, APIs, SaaS products, internal platforms, deployment, observability
 
 <br/>
 
-`PRODUCT SYSTEMS` `12-SHIELD CWE AIRLOCK` `ZERO-CLICK BLAST RADIUS` `APIs` `SAAS` `CLOUD`
+`PRODUCT SYSTEMS` `24-POINT SECURITY & RELIABILITY` `ZERO-CLICK BLAST RADIUS` `APIs` `SAAS` `CLOUD`
 
 <br/>
 
@@ -174,8 +174,8 @@ Substantive contributions to established production codebases, working within ex
 
 | Project | Domain & Stack | Engineering Focus & System Scope | Upstream Work |
 | :--- | :--- | :--- | :---: |
-| **Microsoft Semantic Kernel** | AI Framework · Python | Redis vector search restoration for `redisvl>=0.5` schema API and `include_vectors=False` guard | **Merged**<br/>[PR #14278](https://github.com/microsoft/semantic-kernel/pull/14278) |
 | **Hugging Face Diffusers** | GenAI · Python | InpaintProcessor 3-tuple return contract preservation when mask tensor input is None | **Merged**<br/>[PR #14481](https://github.com/huggingface/diffusers/pull/14481) |
+| **Microsoft Semantic Kernel** | AI Orchestration · Python | Restore Redis vector search across `redisvl>=0.5` schema API and `include_vectors=False` | **Merged**<br/>[PR #14278](https://github.com/microsoft/semantic-kernel/pull/14278) |
 | **SGLang** | LLM Runtime · CUDA | Mid-turn inline system message in-place attachment preserving RadixAttention prefix cache | **Checks Green**<br/>[PR #42533](https://github.com/sgl-project/sglang/pull/42533) |
 | **vLLM** | LLM Serving · Python | Warn on unsupported non-text system content blocks in Anthropic Chat API | **Checks Green**<br/>[PR #61721](https://github.com/vllm-project/vllm/pull/61721) |
 | **vLLM** | LLM Serving · Python | Empty and non-mapping YAML configuration validation preventing unhandled CLI startup crash | **Checks Green**<br/>[PR #60319](https://github.com/vllm-project/vllm/pull/60319) |
@@ -213,7 +213,10 @@ Substantive contributions to established production codebases, working within ex
 | **Redpanda** | Streaming · C++20 | RPC transport memory semaphore unit retention across queued outbound request entries | **9/9 Green**<br/>[PR #31594](https://github.com/redpanda-data/redpanda/pull/31594) |
 | **Apache Arrow** | Data Engine · Rust | Zero-copy IPC buffer alignment and dictionary slice length validation | **Merged**<br/>[PR #11657](https://github.com/apache/arrow-rs/pull/11657) |
 | **Apache DataFusion** | Query Engine · Rust | Preserve schema metadata across record batch partition repartitioning | **Merged**<br/>[PR #26096](https://github.com/apache/datafusion/pull/26096) |
-| **Apache DataFusion** | Query Engine · Rust | Execution layer schema nullability conformance across physical plan operators | **Merged**<br/>[PR #24394](https://github.com/apache/datafusion/pull/24394) |
+| **Apache DataFusion** | Query Engine · Rust | Adapt input batches with stricter nested nullability to planned schema in aggregation | **Merged**<br/>[PR #24394](https://github.com/apache/datafusion/pull/24394) |
+| **Valkey** | Datastore · C99 | Reset imported slot state and flush keys on failed cluster slot import | **Checks Green**<br/>[PR #5052](https://github.com/valkey-io/valkey/pull/5052) |
+| **Valkey GLIDE** | Distributed Client · Rust | Preserve push notification callbacks across dynamic pubsub topology scaling | **Checks Green**<br/>[PR #7435](https://github.com/valkey-io/valkey-glide/pull/7435) |
+| **Qdrant** | Vector Engine · Rust | Prevent unsigned underflow panic in HNSW graph telemetry aggregation | **Checks Green**<br/>[PR #11622](https://github.com/qdrant/qdrant/pull/11622) |
 
 <br/>
 
@@ -222,7 +225,7 @@ Substantive contributions to established production codebases, working within ex
 
 | Project | Domain & Stack | Engineering Focus & System Scope | Upstream Work |
 | :--- | :--- | :--- | :---: |
-| **Meta Pyrefly** | Type Checker · Rust | Descriptor protocol `__get__`/`__set__` binding preservation for initialized class annotations | **Merged**<br/>[PR #4476](https://github.com/meta/pyrefly/pull/4476) |
+| **Meta Pyrefly** | Type Checker · Rust | Descriptor protocol __get__/__set__ binding preservation for initialized class annotations | **Merged**<br/>[PR #4476](https://github.com/meta/pyrefly/pull/4476) |
 | **Meta Pyrefly** | Type Checker · Rust | LSP method-definition autocompletion deduplication inside class bodies | **Merged**<br/>[PR #4304](https://github.com/meta/pyrefly/pull/4304) |
 | **Microsoft Pyright** | Type Checker · TS | Inherited asymmetric descriptor detection and type inference across effective MRO hierarchy | **Merged**<br/>[PR #11605](https://github.com/microsoft/pyright/pull/11605) |
 | **Microsoft TypeSpec** | API Compiler · TS | Playground state synchronization and deterministic compiler regression suite coverage | **Merged**<br/>[PR #11660](https://github.com/microsoft/typespec/pull/11660) |
@@ -230,8 +233,7 @@ Substantive contributions to established production codebases, working within ex
 | **Microsoft Agent Governance** | Agent Safety · Python | Policy fixture schema validation rejecting test definitions missing explicit expectations | **Merged**<br/>[PR #3442](https://github.com/microsoft/agent-governance-toolkit/pull/3442) |
 | **eBay NuRaft** | Consensus · C++17 | Rejection of concurrent snapshot sync requests during asynchronous finalization race window | **Merged**<br/>[PR #663](https://github.com/eBay/NuRaft/pull/663) |
 | **Bushido Han** | Agent Tooling · Rust | Windows project-path normalization compatibility with Claude Code workspace slug rules | **Merged**<br/>[PR #105](https://github.com/TheBushidoCollective/han/pull/105) |
-| **Python iCalendar** | Supply Chain · Python | Immutable Unicode CLDR source commit SHA pinning and provenance for Windows timezones | **Merged**<br/>[PR #1581](https://github.com/collective/icalendar/pull/1581) |
-| **Claude Agent SDK / ADHD** | Agent Runtime · TS | Strict generation-only query tool sandboxing (`tools: []`) preventing shell invocation | **Merged**<br/>[PR #26](https://github.com/UditAkhourii/adhd/pull/26) |
+| **Collective iCalendar** | RFC 5545 Standard · Python | Add Unicode CLDR source version provenance to Windows timezone mapping generation | **Merged**<br/>[PR #1581](https://github.com/collective/icalendar/pull/1581) |
 | **Anthropic MCP SDK** | Agent Protocol · TS | Stream resumption support for SSE event identifiers containing underscore delimiter tokens | **14/14 Green**<br/>[PR #2567](https://github.com/modelcontextprotocol/typescript-sdk/pull/2567) |
 | **Ledger Ragger** | Secure Element · Py | Hardware wallet firmware project discovery across linked git worktrees and submodules | **7/7 Green**<br/>[PR #291](https://github.com/LedgerHQ/ragger/pull/291) |
 | **Ethereum go-ethereum** | Execution · Go | Bound leveldb/pebble database batch memory size during filtermaps log index rollback | **Checks Green**<br/>[PR #35586](https://github.com/ethereum/go-ethereum/pull/35586) |
@@ -280,7 +282,7 @@ Private systems architecture, compiler engineering, and GPU cluster performance 
 
 <div align="center">
 
-<img src="./assets/closing-banner.svg" width="100%" alt="Design · Ship · Verify · Compound" />
+<img src="./assets/closing-banner.svg" width="100%" alt="Patrick Ribbsaeter (Patrick Ribbsäter) — Design · Ship · Verify · Compound" title="Patrick Ribbsaeter (Patrick Ribbsäter)" />
 
 <br/><br/>
 
