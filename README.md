@@ -119,13 +119,13 @@ Architecture, APIs, SaaS products, internal platforms, deployment, observability
 
 <div align="center">
 
-<a href="https://github.com/marketplace/actions/zeroslop-by-ribbsaeter-systems">
+<a href="https://github.com/PatrickRibbsaeter/zeroslop-action">
   <img src="./assets/zeroslop-banner.svg" width="100%" alt="ZeroSlop™ by Ribbsaeter Systems — Autonomous CI pull request verification gatekeeper &amp; Diff Minimization Engine on GitHub Marketplace" />
 </a>
 
 <br/><br/>
 
-<a href="https://github.com/marketplace/actions/zeroslop-by-ribbsaeter-systems">
+<a href="https://github.com/PatrickRibbsaeter/zeroslop-action">
   <img src="./assets/action-marketplace.svg" width="188" height="40" alt="Install ZeroSlop on GitHub Marketplace" />
 </a>
 &nbsp;&nbsp;
@@ -143,7 +143,7 @@ Architecture, APIs, SaaS products, internal platforms, deployment, observability
 
 <br/><br/>
 
-<sub><b>Universal Open Source Standard:</b> <a href="https://github.com/marketplace/actions/zeroslop-by-ribbsaeter-systems"><b>100% Free Forever for Public Repositories via GitHub Action</b></a> <i>(Unlimited PRs · Zero Key Required)</i> &nbsp;·&nbsp; <a href="https://github.com/apps/zeroslop-engine">14-Day Free Evaluation for Organizations</a> <i>(Private Repos)</i> &nbsp;·&nbsp; <a href="https://hf.co/spaces/Patrickribbsaeter/zeroslop-kv-cache-estimator">KV-Cache Estimator on Hugging Face</a></sub>
+<sub><b>Universal Open Source Standard:</b> <a href="https://github.com/PatrickRibbsaeter/zeroslop-action"><b>100% Free Forever for Public Repositories via GitHub Action</b></a> <i>(Unlimited PRs · Zero Key Required)</i> &nbsp;·&nbsp; <a href="https://github.com/apps/zeroslop-engine">14-Day Free Evaluation for Organizations</a> <i>(Private Repos)</i> &nbsp;·&nbsp; <a href="https://hf.co/spaces/Patrickribbsaeter/zeroslop-kv-cache-estimator">KV-Cache Estimator on Hugging Face</a></sub>
 
 </div>
 
@@ -296,6 +296,6 @@ Private systems architecture, compiler engineering, and GPU cluster performance 
 
 <br/><br/>
 
-[Personal Website](https://www.patrickribbsaeter.com/) · [Ribbsaeter Systems](https://www.ribbsaetersystems.com/) · [LinkedIn](https://www.linkedin.com/in/patrickribbsaeter) · [Hugging Face](https://huggingface.co/Patrickribbsaeter)
+[Personal Website](https://www.patrickribbsaeter.com/) · [Ribbsaeter Systems](https://www.ribbsaetersystems.com/) · [LinkedIn](https://www.linkedin.com/in/patrickribbsaeter) · [X (@ribbsaeter)](https://x.com/ribbsaeter) · [Hugging Face](https://huggingface.co/Patrickribbsaeter)
 
 </div>
