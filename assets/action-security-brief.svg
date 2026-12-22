@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="188" height="40" viewBox="0 0 188 40" role="img" aria-labelledby="title-sec desc-sec">
+  <title id="title-sec">ZeroSlop Security Brief</title>
+  <desc id="desc-sec">Button linking to the Ribbsaeter Systems Zero-Retention Security Brief.</desc>
+  <defs>
+    <linearGradient id="bg-sec" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#0E1420"/>
+      <stop offset="1" stop-color="#070B13"/>
+    </linearGradient>
+    <linearGradient id="acc-sec" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#E33126"/>
+      <stop offset="1" stop-color="#FF7A70"/>
+    </linearGradient>
+  </defs>
+  <rect x=".5" y=".5" width="187" height="39" rx="10" fill="url(#bg-sec)" stroke="#FF7A70" stroke-opacity=".38"/>
+  <rect width="4" height="40" rx="2" fill="url(#acc-sec)"/>
+  <g transform="translate(13 10)" fill="none" stroke="#FF8A7A" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="4" y="9" width="12" height="9" rx="2"/>
+    <path d="M7 9V6a3 3 0 0 1 6 0v3"/>
+  </g>
+  <text x="40" y="16" fill="#FF9E94" font-family="'Inter',Arial,sans-serif" font-size="7" font-weight="700" letter-spacing="1.1">ZERO-RETENTION</text>
+  <text x="40" y="28" fill="#F4F9FF" font-family="'Inter',Arial,sans-serif" font-size="9.5" font-weight="800" letter-spacing=".5">SECURITY BRIEF</text>
+  <text x="172" y="25" text-anchor="middle" fill="#FF8A7A" font-family="'Inter',Arial,sans-serif" font-size="15" font-weight="700">↗</text>
+</svg>

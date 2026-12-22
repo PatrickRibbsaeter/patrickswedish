@@ -36,7 +36,7 @@
 
   <!-- Header Title -->
   <text x="420" y="22" text-anchor="middle" fill="#75DDF0" font-family="'Inter',-apple-system,sans-serif" font-size="10.5" font-weight="700" letter-spacing=".8">
-    RUNNER: ubuntu-latest · patrickswedish/zeroslop-action@v1 · EXIT 0
+    RUNNER: ubuntu-latest · zeroslop.studio · sovereign-enclave · EXIT 0
   </text>
 
   <!-- Terminal Console Text -->

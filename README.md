@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/header-v2.svg" width="100%" alt="Patrick Ribbsaeter (Patrick Ribbsäter) — Principal Systems Architect, Software Developer & Technical Founder" title="Patrick Ribbsaeter (Patrick Ribbsäter) — Ribbsaeter Systems" />
+<img src="./assets/header-v2.svg" width="100%" alt="Patrick Ribbsaeter (Patrick Ribbsäter) — Principal Systems Architect, Software Developer &amp; Technical Founder" title="Patrick Ribbsaeter (Patrick Ribbsäter) — Ribbsaeter Systems" />
 
 <br/><br/>
 
@@ -38,7 +38,7 @@ Experienced across complex, unfamiliar, and mission-critical codebases—rapidly
 
 Engineering is approached from an operator's perspective: software as durable, resilient infrastructure designed to build, operate, automate, and scale sovereign businesses.
 
-The commercial foundation spans enterprise technology, physical hardware retail, consumer platforms, media, marketing, global logistics, and digital products. 
+The commercial foundation spans enterprise technology, physical hardware retail, consumer platforms, media, marketing, global logistics, and digital products.
 
 **Industry is not the constraint.** The same systems engineering and architectural discipline applies across technology, finance, healthcare, media, physical infrastructure, and high-security operating environments.
 
@@ -102,35 +102,34 @@ Production AI agents, tool-using workflows, orchestration, MCP integrations, mod
 
 `AGENTS` `MCP` `ORCHESTRATION` `AUTOMATION` `TOOL USE`
 
-
 <br/>
 
 ### 🛡️ 4. Product Systems & Flagship Software (ZeroSlop™)
-*Autonomous pull request verification gatekeeper and deterministic security engine for high-velocity engineering organizations.*
+*Sovereign pull request verification airlock, formal Z3 invariant prover, and deterministic security engine for high-velocity engineering organizations.*
 
-Architecture, APIs, SaaS products, internal platforms, deployment, observability, analytics, billing, and operational workflows — including **ZeroSlop™ by Ribbsaeter Systems**, the sovereign pre-flight pull request verified airlock and deterministic security engine ([**Enterprise Zero-Retention Security Brief →**](https://www.ribbsaetersystems.com/zeroslop/security)).
+Architecture, APIs, SaaS products, internal platforms, deployment, observability, analytics, billing, and operational workflows — including **ZeroSlop™ by Ribbsaeter Systems**, the sovereign pre-flight pull request verification airlock, executable Z3 SMT invariant prover, and deterministic security engine ([**Enterprise Zero-Retention Security Brief →**](https://www.ribbsaetersystems.com/zeroslop/security)).
 
 * **Universal Multi-Tier Ecosystem Coverage**: Engineered to satisfy the uncompromising engineering rigor of the world's most demanding production codebases—hyperscale runtimes, compilers, distributed databases, cloud platforms, and specialized developer toolkits.
 * **Institutional Impact**:
-  * **Engineering Teams**: Guarantees green-first confidence, catches contract breaks and regressions pre-merge, and stops boilerplate churn.
-  * **Technical Leadership & VPs of Engineering**: Enforces strict production verification integrity, zero silent test regressions, and substantial reductions in wasted CI runner compute spend.
+  * **Engineering Teams**: Guarantees green-first confidence, catches contract breaks, UB regressions, and silent test deletions pre-merge, and stops boilerplate churn.
+  * **Technical Leadership & VPs of Engineering**: Enforces strict production verification integrity, formal invariant proofs, and substantial reductions in wasted CI runner compute spend.
 
 <br/>
 
 <div align="center">
 
-<a href="https://github.com/PatrickRibbsaeter/zeroslop-action">
-  <img src="./assets/zeroslop-banner.svg" width="100%" alt="ZeroSlop™ by Ribbsaeter Systems — Autonomous CI pull request verification gatekeeper &amp; Diff Minimization Engine on GitHub Marketplace" />
+<a href="https://zeroslop.studio">
+  <img src="./assets/zeroslop-banner.svg" width="100%" alt="ZeroSlop™ by Ribbsaeter Systems — Sovereign Pull Request Invariant Gatekeeper &amp; Diff Minimization Engine" />
 </a>
 
 <br/><br/>
 
-<a href="https://github.com/PatrickRibbsaeter/zeroslop-action">
-  <img src="./assets/action-marketplace.svg" width="188" height="40" alt="Install ZeroSlop on GitHub Marketplace" />
+<a href="https://zeroslop.studio">
+  <img src="./assets/action-zeroslop-studio.svg" width="188" height="40" alt="Launch ZeroSlop Studio" />
 </a>
 &nbsp;&nbsp;
-<a href="https://github.com/PatrickRibbsaeter/zeroslop-action">
-  <img src="./assets/action-zeroslop-repo.svg" width="188" height="40" alt="ZeroSlop Engine Repository" />
+<a href="https://www.ribbsaetersystems.com/zeroslop/security">
+  <img src="./assets/action-security-brief.svg" width="188" height="40" alt="ZeroSlop Zero-Retention Security Brief" />
 </a>
 &nbsp;&nbsp;
 <a href="https://ribbsaetersystems.com/zeroslop">
@@ -143,13 +142,13 @@ Architecture, APIs, SaaS products, internal platforms, deployment, observability
 
 <br/><br/>
 
-<sub><b>Universal Open Source Standard:</b> <a href="https://github.com/PatrickRibbsaeter/zeroslop-action"><b>100% Free Forever for Public Repositories via GitHub Action</b></a> <i>(Unlimited PRs · Zero Key Required)</i> &nbsp;·&nbsp; <a href="https://github.com/apps/zeroslop-engine">14-Day Free Evaluation for Organizations</a> <i>(Private Repos)</i> &nbsp;·&nbsp; <a href="https://hf.co/spaces/Patrickribbsaeter/zeroslop-kv-cache-estimator">KV-Cache Estimator on Hugging Face</a></sub>
+<sub><b>ZeroSlop™ Ecosystem:</b> <a href="https://zeroslop.studio"><b>ZeroSlop Studio</b></a> <i>(Sovereign Verification &amp; MCP Platform)</i> &nbsp;·&nbsp; <a href="https://github.com/apps/zeroslop-engine">ZeroSlop Engine GitHub App</a> &nbsp;·&nbsp; <a href="https://hf.co/spaces/Patrickribbsaeter/zeroslop-kv-cache-estimator">KV-Cache Estimator on Hugging Face</a></sub>
 
 </div>
 
 <br/>
 
-`PRODUCT SYSTEMS` `24-POINT SECURITY & RELIABILITY` `ZERO-CLICK BLAST RADIUS` `APIs` `SAAS` `CLOUD`
+`PRODUCT SYSTEMS` `Z3 FORMAL PROVER` `AST INVARIANT AIRLOCK` `ZERO-RETENTION ENCLAVE` `APIs` `SAAS`
 
 <br/>
 
@@ -159,7 +158,7 @@ Architecture, APIs, SaaS products, internal platforms, deployment, observability
 | Discipline | Strategic Focus & Execution | Core Capabilities |
 | :--- | :--- | :--- |
 | **Founder-Led Product Strategy** | 0-to-1 product roadmapping, technical defensibility, and developer-first product architecture | `PRODUCT` `0-TO-1` `ROADMAP` |
-| **Go-To-Market (GTM) & Distribution** | GitHub Marketplace launches, developer adoption funnels, and self-serve viral distribution | `GTM` `MARKETPLACE` `DEVREL` |
+| **Go-To-Market (GTM) & Distribution** | Developer platform launches, technical authority, and self-serve product distribution | `GTM` `PLATFORM` `DEVREL` |
 | **Enterprise Sales & Client Advisory** | High-stakes B2B client advisory, commercial contracts, and institutional confidentiality | `B2B SALES` `CLIENT ADVISORY` `DEALS` |
 | **Brand Architecture & Digital Commerce** | Multi-channel media houses, high-converting digital platforms, and luxury brand positioning | `BRANDING` `E-COMMERCE` `MEDIA` |
 
@@ -167,81 +166,88 @@ Architecture, APIs, SaaS products, internal platforms, deployment, observability
 
 ## Selected upstream engineering
 
-Substantive contributions to established production codebases, working within existing architecture, repository conventions, strict engineering standards, review feedback, and regression requirements — categorized across 4 foundational engineering pillars.
+Substantive contributions to established Tier-1 production codebases, working within existing architecture, repository conventions, strict engineering standards, review feedback, and regression requirements — categorized across 4 foundational engineering pillars. Complete archive available on [**patrickribbsaeter.com/work**](https://www.patrickribbsaeter.com/work).
 
 ### ⚡ 1. Frontier AI Inference, GPU Compilers & LLM Runtimes
-*KV-cache prefix optimization, GPU kernel interface slots, model tokenizer parity, and high-throughput inference serving.*
+*KV-cache & MoE kernel safety, GPU compiler interfaces, model processor contracts, and high-throughput inference serving.*
 
 | Project | Domain & Stack | Engineering Focus & System Scope | Upstream Work |
 | :--- | :--- | :--- | :---: |
-| **Hugging Face Diffusers** | GenAI · Python | InpaintProcessor 3-tuple return contract preservation when mask tensor input is None | **Merged**<br/>[PR #14481](https://github.com/huggingface/diffusers/pull/14481) |
+| **Hugging Face Diffusers** | GenAI · Python | `InpaintProcessor` 3-tuple return contract preservation when mask tensor input is `None` | **Merged**<br/>[PR #14481](https://github.com/huggingface/diffusers/pull/14481) |
 | **Microsoft Semantic Kernel** | AI Orchestration · Python | Restore Redis vector search across `redisvl>=0.5` schema API and `include_vectors=False` | **Merged**<br/>[PR #14278](https://github.com/microsoft/semantic-kernel/pull/14278) |
-| **SGLang** | LLM Runtime · CUDA | Mid-turn inline system message in-place attachment preserving RadixAttention prefix cache | **Checks Green**<br/>[PR #42533](https://github.com/sgl-project/sglang/pull/42533) |
-| **vLLM** | LLM Serving · Python | Warn on unsupported non-text system content blocks in Anthropic Chat API | **Checks Green**<br/>[PR #61721](https://github.com/vllm-project/vllm/pull/61721) |
-| **vLLM** | LLM Serving · Python | Empty and non-mapping YAML configuration validation preventing unhandled CLI startup crash | **Checks Green**<br/>[PR #60319](https://github.com/vllm-project/vllm/pull/60319) |
-| **OpenAI Triton** | GPU Compiler · C++ | Nanobind static build free-threaded Python PEP 703 GIL module slot declaration | **Checks Green**<br/>[PR #12221](https://github.com/triton-lang/triton/pull/12221) |
-| **Aider** | AI Dev Tool · Python | Enforce strict token budget ceiling during repository map binary search | **Checks Green**<br/>[PR #5854](https://github.com/Aider-AI/aider/pull/5854) |
-| **Continue** | AI Dev Tool · TS | Prevent negative prompt budget and silent prompt wipeout on small context models | **Checks Green**<br/>[PR #13379](https://github.com/continuedev/continue/pull/13379) |
+| **vLLM** | LLM Serving · CUDA/Py | Cap float32 fused MoE tile sizes and stages to prevent shared-memory `OutOfResources` | **Open**<br/>[PR #61931](https://github.com/vllm-project/vllm/pull/61931) |
+| **vLLM** | LLM Serving · Python | Warn on unsupported non-text system content blocks in Anthropic Chat API | **Open**<br/>[PR #61721](https://github.com/vllm-project/vllm/pull/61721) |
+| **SGLang** | LLM Runtime · Python | Prevent profiler filename components from escaping `output_dir` | **Open**<br/>[PR #44609](https://github.com/sgl-project/sglang/pull/44609) |
+| **OpenAI Triton** | GPU Compiler · C++ | Nanobind static build free-threaded Python PEP 703 GIL module slot declaration | **Open**<br/>[PR #12221](https://github.com/triton-lang/triton/pull/12221) |
+| **Aider** | AI Dev Tool · Python | Enforce strict token budget ceiling during repository map binary search | **Open**<br/>[PR #5854](https://github.com/Aider-AI/aider/pull/5854) |
+| **Continue** | AI Dev Tool · TS | Prevent negative prompt budget and silent prompt wipeout on small context models | **Open**<br/>[PR #13379](https://github.com/continuedev/continue/pull/13379) |
 
 <br/>
 
-### 🏛️ 2. Compilers, Low-Level Systems & MicroVM Infrastructure
-*Vector code generation, register liveness preservation, async event-loop timer tracking, and kernel-adjacent microVM runtimes.*
+### 🏛️ 2. Compilers, Low-Level Systems, Networking & MicroVM Infrastructure
+*Vector code generation, compiler alias/evolution soundness, eBPF network policy, async runtimes, and microVM isolation.*
 
 | Project | Domain & Stack | Engineering Focus & System Scope | Upstream Work |
 | :--- | :--- | :--- | :---: |
 | **LLVM** | Compiler · C++ | X86 SelectionDAG non-power-of-two vector integer division vectorization and target lowering | **Merged**<br/>[PR #215076](https://github.com/llvm/llvm-project/pull/215076) |
+| **Wasmtime / Cranelift** | Compiler · Rust | Observe regionless stores across control-flow joins in Cranelift backend | **Merged**<br/>[PR #15690](https://github.com/bytecodealliance/wasmtime/pull/15690) |
+| **Cilium (CNCF)** | eBPF Networking · Go | Prevent Baseline network policy tier from overriding Normal default-deny | **Merged**<br/>[PR #50768](https://github.com/cilium/cilium/pull/50768) |
 | **Tokio** | Async Runtime · Rust | Current-thread paused time wake tracking and zero-syscall timer queue preservation | **Merged**<br/>[PR #8595](https://github.com/tokio-rs/tokio/pull/8595) |
-| **LLVM** | Compiler · C++ | X86 CodeGen preserve XMM register liveness across VZEROUPPER and check register clobbers | **12/12 Green**<br/>[PR #218873](https://github.com/llvm/llvm-project/pull/218873) |
-| **AWS Firecracker** | MicroVM · Rust | Resolved clippy infallible destructuring match on TimerFd in optimized release builds | **Merged**<br/>[PR #6262](https://github.com/firecracker-microvm/firecracker/pull/6262) |
-| **Datadog Vector** | Telemetry Pipeline · Rust | Line ending normalization and recursive directory walking for cue fmt docs check | **Merged**<br/>[PR #26725](https://github.com/vectordotdev/vector/pull/26725) |
-| **Bun** | JS Runtime · Zig | Node.js Buffer per-encoding methods receiver type conformance in JavaScriptCore bindings | **2/2 Green**<br/>[PR #44571](https://github.com/oven-sh/bun/pull/44571) |
-| **Cloudflare Workers SDK** | Edge Runtime · TS | Raw TCP socket streaming and backpressure handling for rejected WebSocket upgrades | **54/54 Green**<br/>[PR #15205](https://github.com/cloudflare/workers-sdk/pull/15205) |
+| **AWS Firecracker** | MicroVM · Rust | Resolve clippy infallible destructuring match on `TimerFd` in optimized release builds | **Merged**<br/>[PR #6262](https://github.com/firecracker-microvm/firecracker/pull/6262) |
+| **OpenTelemetry Collector** | Telemetry · Go | Prefix relative local module `replace` paths with `./` in `cmd/builder` | **Merged**<br/>[PR #16654](https://github.com/open-telemetry/opentelemetry-collector/pull/16654) |
+| **Datadog Vector** | Telemetry Pipeline · Rust | Line ending normalization and recursive directory walking for `cue fmt` docs check | **Merged**<br/>[PR #26725](https://github.com/vectordotdev/vector/pull/26725) |
+| **LLVM** | Compiler · C++ | Require loop-invariant guard in `ScalarEvolution::isImpliedViaMerge` for loop-header PHIs | **12/12 Green**<br/>[PR #255037](https://github.com/llvm/llvm-project/pull/255037) |
+| **LLVM** | Compiler · C++ | Fix narrow shift-amount and vector poison crashes in `InstCombine` shift-mask folding | **Checks Green**<br/>[PR #255055](https://github.com/llvm/llvm-project/pull/255055) |
+| **Bun** | JS Runtime · Zig | Node.js `Buffer` per-encoding receiver type conformance in JavaScriptCore bindings | **Open**<br/>[PR #44571](https://github.com/oven-sh/bun/pull/44571) |
+| **Quinn** | QUIC Protocol · Rust | Bound received range set in unordered stream assembler | **Open**<br/>[PR #3120](https://github.com/quinn-rs/quinn/pull/3120) |
+| **HashiCorp Nomad** | Orchestrator · Go | Handle `Destroy` and `Shutdown` cleanly in `allocrunner` when `Run` never started | **Open**<br/>[PR #28849](https://github.com/hashicorp/nomad/pull/28849) |
 
 <br/>
 
 ### 💾 3. High-Performance Data Engines & Distributed OLAP
-*Vectorized query execution, partition in-memory ordering, schema nullability conformance, and distributed storage engines.*
+*Vectorized query execution, replicated sort keys, live cache reload safety, schema nullability conformance, and distributed storage.*
 
 | Project | Domain & Stack | Engineering Focus & System Scope | Upstream Work |
 | :--- | :--- | :--- | :---: |
-| **DuckDB** | Database · C++ | PIVOT IN list zero-argument `row()` expression preservation and null dereference guard | **Merged**<br/>[PR #26443](https://github.com/duckdb/duckdb/pull/26443) |
-| **Meta Velox** | Query Engine · C++20 | TopNRowNumber in-memory rank ordering correctness and partition stream execution parity | **Merged**<br/>[PR #18529](https://github.com/facebookincubator/velox/pull/18529) |
+| **ClickHouse** | OLAP Engine · C++20 | Remove sparse serialization for nested `Nullable` columns for clients before 25.12 | **Merged**<br/>[PR #142815](https://github.com/ClickHouse/ClickHouse/pull/142815) |
+| **DuckDB** | Database · C++ | `PIVOT IN` list zero-argument `row()` expression preservation and null dereference guard | **Merged**<br/>[PR #26443](https://github.com/duckdb/duckdb/pull/26443) |
+| **Velox (Meta Velox)** | Query Engine · C++20 | `TopNRowNumber` in-memory rank ordering correctness and partition stream execution parity | **Merged**<br/>[PR #18529](https://github.com/velox-foundation/velox/pull/18529) |
 | **Valkey** | Datastore · C99 | Cluster key-slot resolution and client-side cache validation for arbitrary key commands | **Merged**<br/>[PR #4424](https://github.com/valkey-io/valkey/pull/4424) |
-| **ClickHouse** | OLAP Engine · C++20 | Bounds validation on parallel replicas legacy query plan limit enforcement pipeline | **174/176 Green**<br/>[PR #114954](https://github.com/ClickHouse/ClickHouse/pull/114954) |
-| **ArcticDB** | Versioned Store · C++ | Pipelined asynchronous chunk reads during multi-version background compaction | **Checks Green**<br/>[PR #3324](https://github.com/man-group/ArcticDB/pull/3324) |
-| **Redpanda** | Streaming · C++20 | RPC transport memory semaphore unit retention across queued outbound request entries | **9/9 Green**<br/>[PR #31594](https://github.com/redpanda-data/redpanda/pull/31594) |
-| **Apache Arrow** | Data Engine · Rust | Zero-copy IPC buffer alignment and dictionary slice length validation | **Merged**<br/>[PR #11657](https://github.com/apache/arrow-rs/pull/11657) |
-| **Apache DataFusion** | Query Engine · Rust | Preserve schema metadata across record batch partition repartitioning | **Merged**<br/>[PR #26096](https://github.com/apache/datafusion/pull/26096) |
+| **Apache Arrow** | Data Engine · Rust | Fix `Fields::filter_leaves` for `ListView` and `LargeListView` schemas | **Merged**<br/>[PR #11657](https://github.com/apache/arrow-rs/pull/11657) |
+| **Apache DataFusion** | Query Engine · Rust | Downcast to `FixedSizeBinaryArray` in `CASE` literal lookup table | **Merged**<br/>[PR #26096](https://github.com/apache/datafusion/pull/26096) |
 | **Apache DataFusion** | Query Engine · Rust | Adapt input batches with stricter nested nullability to planned schema in aggregation | **Merged**<br/>[PR #24394](https://github.com/apache/datafusion/pull/24394) |
-| **Valkey** | Datastore · C99 | Reset imported slot state and flush keys on failed cluster slot import | **Checks Green**<br/>[PR #5052](https://github.com/valkey-io/valkey/pull/5052) |
-| **Valkey GLIDE** | Distributed Client · Rust | Preserve push notification callbacks across dynamic pubsub topology scaling | **Checks Green**<br/>[PR #7435](https://github.com/valkey-io/valkey-glide/pull/7435) |
-| **Qdrant** | Vector Engine · Rust | Prevent unsigned underflow panic in HNSW graph telemetry aggregation | **Checks Green**<br/>[PR #11622](https://github.com/qdrant/qdrant/pull/11622) |
+| **ClickHouse** | OLAP Engine · C++20 | Keep replicated sort keys in `ColumnReplicated` in `MergeSorter` | **Approved · 198/198**<br/>[PR #142652](https://github.com/ClickHouse/ClickHouse/pull/142652) |
+| **ClickHouse** | OLAP Engine · C++20 | Fix failed `DROP TABLE` leaving replicated table read-only | **Approved**<br/>[PR #142690](https://github.com/ClickHouse/ClickHouse/pull/142690) |
+| **ClickHouse** | OLAP Engine · C++20 | Enforce live `QueryResultCache` entry limits on in-flight writers after `SYSTEM RELOAD CONFIG` | **Open**<br/>[PR #145143](https://github.com/ClickHouse/ClickHouse/pull/145143) |
+| **Polars** | DataFrame · Rust/Py | Avoid `i64` nanosecond overflow when scaling sub-daily `Duration` | **Open**<br/>[PR #30579](https://github.com/pola-rs/polars/pull/30579) |
+| **Redpanda** | Streaming · C++20 | RPC transport memory semaphore unit retention across queued outbound request entries | **Open**<br/>[PR #31594](https://github.com/redpanda-data/redpanda/pull/31594) |
+| **ArcticDB** | Versioned Store · C++ | Pipelined asynchronous chunk reads during multi-version background compaction | **Open**<br/>[PR #3324](https://github.com/man-group/ArcticDB/pull/3324) |
+| **NATS Server** | Messaging · Go | Bound JetStream filestore block-skip checks by matched subjects | **Open**<br/>[PR #9033](https://github.com/nats-io/nats-server/pull/9033) |
 
 <br/>
 
-### 🤖 4. Autonomous Agent Protocols, Type Systems & Security Governance
-*Deterministic approval chains, MCP protocol streaming, type inference hierarchies, and cryptographic consensus.*
+### 🤖 4. Autonomous Agent Protocols, Type Systems, Consensus & Security
+*Deterministic approval chains, Raft consensus safety, MCP streaming, type inference hierarchies, and security tooling.*
 
 | Project | Domain & Stack | Engineering Focus & System Scope | Upstream Work |
 | :--- | :--- | :--- | :---: |
-| **Meta Pyrefly** | Type Checker · Rust | Descriptor protocol __get__/__set__ binding preservation for initialized class annotations | **Merged**<br/>[PR #4476](https://github.com/meta/pyrefly/pull/4476) |
-| **Meta Pyrefly** | Type Checker · Rust | LSP method-definition autocompletion deduplication inside class bodies | **Merged**<br/>[PR #4304](https://github.com/meta/pyrefly/pull/4304) |
+| **eBay NuRaft** | Consensus · C++17 | Fix iterator invalidation in `handle_append_entries_resp` when `srv_to_leave` times out | **Merged**<br/>[PR #674](https://github.com/eBay/NuRaft/pull/674) |
+| **eBay NuRaft** | Consensus · C++17 | Rejection of concurrent snapshot sync requests during asynchronous finalization race window | **Merged**<br/>[PR #663](https://github.com/eBay/NuRaft/pull/663) |
 | **Microsoft Pyright** | Type Checker · TS | Inherited asymmetric descriptor detection and type inference across effective MRO hierarchy | **Merged**<br/>[PR #11605](https://github.com/microsoft/pyright/pull/11605) |
 | **Microsoft TypeSpec** | API Compiler · TS | Playground state synchronization and deterministic compiler regression suite coverage | **Merged**<br/>[PR #11660](https://github.com/microsoft/typespec/pull/11660) |
 | **Microsoft Agent Governance** | Agent Safety · Python | Fail-closed approval-chain security enforcement for zero-required-stage configurations | **Merged**<br/>[PR #3448](https://github.com/microsoft/agent-governance-toolkit/pull/3448) |
 | **Microsoft Agent Governance** | Agent Safety · Python | Policy fixture schema validation rejecting test definitions missing explicit expectations | **Merged**<br/>[PR #3442](https://github.com/microsoft/agent-governance-toolkit/pull/3442) |
-| **eBay NuRaft** | Consensus · C++17 | Rejection of concurrent snapshot sync requests during asynchronous finalization race window | **Merged**<br/>[PR #663](https://github.com/eBay/NuRaft/pull/663) |
+| **Pydantic Logfire** | Observability · Python | Return `Logfire` instance from `logfire-api` `configure()` when SDK is not installed | **Merged**<br/>[PR #2716](https://github.com/pydantic/logfire/pull/2716) |
+| **Trail of Bits (`meteorjson`)** | Security · Python/C | CI smoke-testing for experimental CPython 3.14t free-threaded wheels | **Merged**<br/>[PR #107](https://github.com/trailofbits/meteorjson/pull/107) |
+| **PyCalendar iCalendar** | RFC 5545 · Python | Add Unicode CLDR source version provenance to Windows timezone mapping generation | **Merged**<br/>[PR #1581](https://github.com/PyCalendar/icalendar/pull/1581) |
 | **Bushido Han** | Agent Tooling · Rust | Windows project-path normalization compatibility with Claude Code workspace slug rules | **Merged**<br/>[PR #105](https://github.com/TheBushidoCollective/han/pull/105) |
-| **Collective iCalendar** | RFC 5545 Standard · Python | Add Unicode CLDR source version provenance to Windows timezone mapping generation | **Merged**<br/>[PR #1581](https://github.com/collective/icalendar/pull/1581) |
-| **Anthropic MCP SDK** | Agent Protocol · TS | Stream resumption support for SSE event identifiers containing underscore delimiter tokens | **14/14 Green**<br/>[PR #2567](https://github.com/modelcontextprotocol/typescript-sdk/pull/2567) |
-| **Ledger Ragger** | Secure Element · Py | Hardware wallet firmware project discovery across linked git worktrees and submodules | **7/7 Green**<br/>[PR #291](https://github.com/LedgerHQ/ragger/pull/291) |
-| **Ethereum go-ethereum** | Execution · Go | Bound leveldb/pebble database batch memory size during filtermaps log index rollback | **Checks Green**<br/>[PR #35586](https://github.com/ethereum/go-ethereum/pull/35586) |
-| **Paradigm Reth** | Execution · Rust | Transaction pool live iterator candidate demotion when earlier transactions are reinserted | **Mergeable**<br/>[PR #27707](https://github.com/paradigmxyz/reth/pull/27707) |
-| **Web3.py** | Ethereum SDK · Py | Async socket teardown lifecycle synchronization and deterministic future test harness | **Tests Green**<br/>[PR #3872](https://github.com/ApeWorX/web3.py/pull/3872) |
-| **Vercel Next.js** | Web Framework · TS | Segment-cache client navigation recovery with full-page fallback guard on stale prefetches | **3/3 Green**<br/>[PR #97815](https://github.com/vercel/next.js/pull/97815) |
+| **Anthropic MCP SDK** | Agent Protocol · TS | Stream resumption support for SSE event identifiers containing underscore delimiter tokens | **Open**<br/>[PR #2567](https://github.com/modelcontextprotocol/typescript-sdk/pull/2567) |
+| **Ethereum go-ethereum** | Execution · Go | Bound leveldb/pebble database batch memory size during filtermaps log index rollback | **Open**<br/>[PR #35586](https://github.com/ethereum/go-ethereum/pull/35586) |
+| **Ledger Ragger** | Secure Element · Py | Hardware wallet firmware project discovery across linked git worktrees and submodules | **Open**<br/>[PR #291](https://github.com/LedgerHQ/ragger/pull/291) |
+| **Argo Rollouts (CNCF)** | Progressive Delivery · Go | Ignore `NewRSAvailableReason` in `RolloutTimedOut` controller reconciliation | **Open**<br/>[PR #5317](https://github.com/argoproj/argo-rollouts/pull/5317) |
+| **Vercel Next.js** | Web Framework · TS | Segment-cache client navigation recovery with full-page fallback guard on stale prefetches | **Open**<br/>[PR #97815](https://github.com/vercel/next.js/pull/97815) |
 
-Additional upstream work spans **Meta Pyrefly, Google ADK, OpenAI Python, Ethereum go-ethereum, Bitcoin Core, iCalendar, Vercel AI SDK, Claude Agent SDK ecosystems, Docker, JAX, Cloudflare Workers, Solana Web3.js**, and other production systems.
+Additional upstream engineering spans **ClickHouse, LLVM, DuckDB, Cilium, Wasmtime, Polars, Valkey, Apache DataFusion, Apache Arrow, OpenTelemetry, AWS Firecracker, Ethereum go-ethereum, Vercel Next.js, Anthropic MCP**, and other production infrastructure systems.
 
 > Independent upstream engineering. Contributions do not imply employment, partnership, endorsement, or client relationships with the organizations listed above.
 
@@ -275,8 +281,7 @@ Private systems architecture, compiler engineering, and GPU cluster performance 
 | **Principal Architecture Retainer** | Continuous compiler & kernel verified authoring, low-level inference release gatekeeping, direct CTO advisory, and emergency cluster SLA | **$85,000 – $175,000 / mo**<br/>*(Quarterly · 2 Slots Only)* | [**Inquire Retainer →**](https://www.patrickribbsaeter.com/contact?tier=retainer) |
 | **Time & Materials SWAT** | Founder-led senior capacity for high-severity production stalls, compiler bug hunts, and evolving codebases | **$20,000 – $35,000 / wk**<br/>*(Immediate Availability)* | [**Retain Capacity →**](https://www.patrickribbsaeter.com/contact?tier=swat) |
 
-> Complete deliverables, threat models, and corporate invoicing details available on [**patrickribbsaeter.com/#pricing**](https://www.patrickribbsaeter.com/#pricing) or inquire directly via [**patrickribbsaeter.com/contact**](https://www.patrickribbsaeter.com/contact). Multi-engineer delivery teams and enterprise MSAs partner directly through [**Ribbsaeter Systems™**](https://www.ribbsaetersystems.com/).
-
+> Complete deliverables, threat models, and corporate invoicing details available on [**patrickribbsaeter.com/work-with-me**](https://www.patrickribbsaeter.com/work-with-me) or inquire directly via [**patrickribbsaeter.com/contact**](https://www.patrickribbsaeter.com/contact). Multi-engineer delivery teams and enterprise MSAs partner directly through [**Ribbsaeter Systems™**](https://www.ribbsaetersystems.com/).
 
 <br/>
 
@@ -286,16 +291,12 @@ Private systems architecture, compiler engineering, and GPU cluster performance 
 
 <br/><br/>
 
-<a href="https://github.com/PatrickRibbsaeter">
-  <img src="./assets/telemetry-live.svg" height="28" alt="Live Telemetry Status" />
-</a>
-&nbsp;&nbsp;
-<a href="https://github.com/PatrickRibbsaeter">
-  <img src="https://www.ribbsaetersystems.com/api/v1/badge?label=VERIFIED+IMPRESSIONS&status=342+ACTIVE" height="28" alt="Verified Profile Impressions" />
+<a href="https://www.patrickribbsaeter.com/work">
+  <img src="./assets/telemetry-live.svg" height="28" alt="Verified Upstream Engineering Archive" />
 </a>
 
 <br/><br/>
 
-[Personal Website](https://www.patrickribbsaeter.com/) · [Ribbsaeter Systems](https://www.ribbsaetersystems.com/) · [LinkedIn](https://www.linkedin.com/in/patrickribbsaeter) · [X (@ribbsaeter)](https://x.com/ribbsaeter) · [Hugging Face](https://huggingface.co/Patrickribbsaeter)
+[Personal Website](https://www.patrickribbsaeter.com/) · [Ribbsaeter Systems](https://www.ribbsaetersystems.com/) · [ZeroSlop Studio](https://zeroslop.studio) · [LinkedIn](https://www.linkedin.com/in/patrickribbsaeter) · [X (@ribbsaeter)](https://x.com/ribbsaeter) · [Hugging Face](https://huggingface.co/Patrickribbsaeter)
 
 </div>
